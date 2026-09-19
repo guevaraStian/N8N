@@ -32,4 +32,4 @@ cd N8N
 git push origin master
 ```
 
-Luego de tener descargado el codigo de programacion dentro de cada json, se procede a abrir n8n y ejecutar el codigo.
+Luego de tener descargado el codigo de programacion dentro de cada json, se procede a abrir n8n y ejecutar el codigo json como codigo fuente en la aplicacion n8n.
