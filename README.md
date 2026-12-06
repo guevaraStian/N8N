@@ -1,6 +1,6 @@
 PROYECTOS RELACIONADOS A N8N 
 
-Los proyectos que hay aqui son del clima de cali en la actualidad con n8n y generador de archivo html y pdf, tambien hay un proyecto n8n que sirve para guardar las noticias mas importantes del momento en html. El n8n sirve para automatizar software usando apis y activadores. Se integraran diferentes aplicaciones con este orquestador. Con el fin de poner a funcionar el software se necesita descargar javascript y npm con el fin de luego poder ejecutar software en 8n8. 
+Los proyectos que hay aqui son del clima de cali en la actualidad con n8n y generador de archivo html y pdf, tambien hay un proyecto n8n que sirve para guardar las noticias mas importantes del momento en html. El n8n sirve para automatizar software usando apis y activadores que se ejecutan automáticamente luego de programmarse . Se integraran diferentes aplicaciones con este orquestador. Con el fin de poner a funcionar el software se necesita descargar javascript y npm con el fin de luego poder ejecutar software en 8n8. 
 
 
 El comando de consola para intalar GIT en cada sistema operativo es el siguiente.
